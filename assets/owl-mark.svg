@@ -1,12 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title">
-  <title id="title">Símbolo de coruja</title>
-  <path d="M38 270 A150 150 0 0 1 246 28" fill="none" stroke="#C69237" stroke-width="9" stroke-linecap="round"/>
-  <path d="M105 88 Q148 94 166 127 Q185 94 230 88 L214 109 Q197 119 185 142 Q174 158 166 174 Q157 157 145 142 Q130 119 113 109 Z" fill="#19364A"/>
-  <path d="M116 124 Q139 128 149 149 Q141 160 128 154 Q116 147 116 124Z" fill="#19364A"/>
-  <path d="M216 124 Q193 128 183 149 Q191 160 204 154 Q216 147 216 124Z" fill="#19364A"/>
-  <path d="M162 176 Q171 183 181 176" fill="none" stroke="#19364A" stroke-width="8" stroke-linecap="round"/>
-  <path d="M160 182 C125 190 92 225 60 304 C98 281 137 258 167 214 C177 201 182 190 181 180Z" fill="#19364A"/>
-  <path d="M178 188 C166 228 131 267 68 333 C117 318 165 296 198 255 C214 234 223 207 218 187Z" fill="#7F9368"/>
-  <path d="M224 177 C235 222 219 272 179 310" fill="none" stroke="#19364A" stroke-width="8" stroke-linecap="round"/>
-  <path d="M179 310 L207 310 L222 324 L127 324" fill="none" stroke="#19364A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Ícone da coruja</title>
+  <rect x="28" y="28" width="544" height="544" rx="108" fill="#082D49"/>
+  <path d="M165 418 A202 202 0 0 1 429 111" fill="none" stroke="#D8A443" stroke-width="10" stroke-linecap="round"/>
+  <path d="M267 164 Q300 170 361 204 Q404 178 454 164 Q433 219 387 246 Q350 266 300 278 Q250 266 213 246 Q167 219 146 164 Q196 178 239 204Z" fill="#F3EFE6"/>
+  <path d="M218 220 Q258 224 281 263 Q264 283 237 267 Q218 254 218 220Z" fill="#F3EFE6"/>
+  <path d="M382 220 Q342 224 319 263 Q336 283 363 267 Q382 254 382 220Z" fill="#F3EFE6"/>
+  <path d="M239 230 Q263 231 276 253 Q264 266 247 257 Q236 249 239 230Z" fill="#082D49"/>
+  <path d="M361 230 Q337 231 324 253 Q336 266 353 257 Q364 249 361 230Z" fill="#082D49"/>
+  <path d="M292 279 L308 279 L300 296Z" fill="#D8A443"/>
+  <path d="M300 294 C251 303 200 351 174 474 C228 438 280 388 313 323Z" fill="#F3EFE6"/>
+  <path d="M313 306 C296 373 244 437 180 520 C269 495 350 449 394 382 Q415 348 412 287 Q385 313 354 319Z" fill="#A6B66C"/>
+  <path d="M416 280 C435 343 413 421 358 470" fill="none" stroke="#F3EFE6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M358 470 L317 503 L420 503" fill="none" stroke="#F3EFE6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
